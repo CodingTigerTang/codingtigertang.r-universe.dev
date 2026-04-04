@@ -2,5 +2,9 @@
   {
     "package": "sparkler",
     "url": "https://github.com/CodingTigerTang/sparkler"
+  },
+  {
+    "package": "deckroadmap",
+    "url": "https://github.com/CodingTigerTang/deckroadmap"
   }
 ]
